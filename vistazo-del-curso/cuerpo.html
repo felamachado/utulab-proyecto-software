@@ -1,0 +1,74 @@
+<style>
+.camino{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+.camino::before{content:"";position:absolute;left:0;right:0;top:118px;border-top:3px solid var(--ink)}
+.camino li{position:relative}
+.camino svg{display:block;width:100%;max-width:170px;height:auto;margin-bottom:22px}
+.camino b{display:block;font-size:18px;line-height:1.2}
+.camino small{display:block;font-size:14px;color:var(--suave);margin:2px 0 6px}
+.camino span{font-size:15px;line-height:1.4;display:block}
+.k{fill:var(--ink)}.p{fill:var(--plano)}.w{fill:var(--bg)}.s{fill:light-dark(#bdbdb8,#3a3a37)}.y{fill:#ffe600}
+.heroe{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.dibujo{width:100%;height:auto;max-height:440px}
+@media (max-width:760px){.heroe{grid-template-columns:1fr}.dibujo{max-width:260px;justify-self:center}}
+.plano .p{fill:light-dark(#c4c4bf,#3a3a37)}
+@media (max-width:760px){.camino{grid-template-columns:1fr;gap:18px}.camino::before{left:44px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid var(--ink)}.camino li{display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:center}.camino svg{margin:0;background:var(--plano)}}
+</style>
+<section class="band"><div class="heroe">
+<div>
+<p class="marca"><b>UTULAB</b> · Proyecto de software</p>
+<h1>En noviembre, tu equipo presenta un software que resuelve un problema real.</h1>
+<p class="grande">Y cuenta cómo llegó hasta él.</p>
+<p class="meta">Inicio del año · 20 minutos</p>
+</div>
+<svg class="dibujo" viewBox="0 0 420 360" aria-hidden="true">
+<ellipse class="s" cx="230" cy="338" rx="170" ry="14"/>
+<g transform="rotate(-9 140 190)"><rect class="w" x="40" y="70" width="190" height="240" stroke="var(--ink)" stroke-width="5"/>
+<rect x="66" y="98" width="138" height="54" fill="none" stroke="var(--ink)" stroke-width="4" stroke-dasharray="10 7"/>
+<path d="M66 180h120M66 204h84M66 250h138M66 274h100" stroke="var(--ink)" stroke-width="5" stroke-dasharray="10 7"/></g>
+<rect class="k" x="214" y="24" width="168" height="300" rx="22"/>
+<rect class="w" x="228" y="56" width="140" height="232" rx="4"/>
+<rect class="p" x="244" y="74" width="108" height="56"/>
+<rect class="k" x="244" y="146" width="108" height="12"/><rect class="k" x="244" y="170" width="72" height="12"/>
+<rect class="p" x="244" y="200" width="50" height="40"/><rect class="p" x="302" y="200" width="50" height="40"/>
+<rect class="y" x="244" y="254" width="108" height="22"/>
+<circle class="p" cx="298" cy="306" r="8"/>
+</svg>
+</div></section>
+
+<section class="band plano"><div>
+<h2>El camino</h2>
+<ol class="camino">
+<li><svg viewBox="0 0 160 120" aria-hidden="true"><ellipse class="s" cx="82" cy="112" rx="62" ry="6"/><rect class="k" x="22" y="46" width="116" height="62" rx="4"/><rect class="w" x="22" y="58" width="116" height="6"/><path class="k" d="M58 46V30a6 6 0 0 1 6-6h32a6 6 0 0 1 6 6v16h-10V34H68v12z"/><rect class="w" x="70" y="68" width="20" height="12" rx="2"/><rect class="p" x="120" y="64" width="18" height="44"/></svg>
+<div><b>Caja de herramientas</b><span>Practicás técnicas cortas.</span></div></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true"><ellipse class="s" cx="80" cy="112" rx="58" ry="6"/><path class="k" d="M20 22h76a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H50l-18 16V74H20a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8z"/><path class="w" d="M70 48h70a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8h-8v14l-16-14H70a8 8 0 0 1-8-8V56a8 8 0 0 1 8-8z" stroke="var(--ink)" stroke-width="4"/><rect class="w" x="28" y="36" width="50" height="6"/><rect class="w" x="28" y="50" width="34" height="6"/><rect class="k" x="78" y="62" width="50" height="6"/><rect class="k" x="78" y="76" width="30" height="6"/></svg>
+<div><b>Explorar y comprender</b><span>Hablás con los usuarios.</span></div></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true"><ellipse class="s" cx="80" cy="112" rx="48" ry="6"/><circle class="k" cx="80" cy="58" r="48"/><circle class="w" cx="80" cy="58" r="34"/><circle class="k" cx="80" cy="58" r="20"/><circle class="w" cx="80" cy="58" r="7"/><path class="k" d="M80 58l58-44 6 8-58 40z"/><path class="k" d="M136 8l16 2-6 14z"/></svg>
+<div><b>Definir el problema</b><span>Elegís qué resolver y para quién.</span></div></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true"><ellipse class="s" cx="84" cy="112" rx="60" ry="6"/><g transform="rotate(-10 52 64)"><rect class="w" x="18" y="24" width="64" height="80" stroke="var(--ink)" stroke-width="3"/><path d="M28 40h40M28 52h28M28 74h44" stroke="var(--ink)" stroke-width="3" stroke-dasharray="6 4"/></g><rect class="k" x="80" y="10" width="58" height="100" rx="9"/><rect class="w" x="86" y="22" width="46" height="76" rx="2"/><rect class="p" x="92" y="30" width="34" height="18"/><rect class="k" x="92" y="56" width="34" height="5"/><rect class="k" x="92" y="66" width="22" height="5"/><rect class="k" x="92" y="80" width="34" height="11" rx="2"/></svg>
+<div><b>Crear y probar</b><span>Prototipás y probás con usuarios.</span></div></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true"><ellipse class="s" cx="80" cy="112" rx="58" ry="6"/><path class="k" d="M44 76l-16 36h8l14-32zM116 76l16 36h-8l-14-32zM76 76h8v36h-8z"/><rect class="k" x="24" y="18" width="112" height="62" rx="3"/><rect class="w" x="30" y="24" width="100" height="50"/><rect class="k" x="40" y="54" width="12" height="14"/><rect class="k" x="58" y="44" width="12" height="24"/><rect class="k" x="76" y="34" width="12" height="34"/><path class="k" d="M118 4v40h4V4z"/><path class="k" d="M122 6h30l-8 10 8 10h-30z"/></svg>
+<div><b>Defensa</b><small>noviembre</small><span>Contás el camino y respondés preguntas.</span></div></li>
+</ol>
+</div></section>
+
+<section class="band"><div>
+<div class="dos">
+<div><h3>En el taller</h3><p class="grande">Programás el software.</p></div>
+<div><h3>En UTULAB</h3><p class="grande">Hacés que sirva: para quién, qué resuelve, cómo se prueba.</p></div>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div>
+<h2>Lo que vas a entregar</h2>
+<div class="tres">
+<div><h3>Bitácora</h3><p>El registro de las decisiones del equipo. Se entrega por partes, cuando el proyecto avanza.</p></div>
+<div><h3>Prototipos</h3><p>Primero en papel, después navegables. Siempre probados con usuarios.</p></div>
+<div><h3>Defensa</h3><p>Se evalúa sobre todo el proceso: un proyecto sin terminar se defiende bien si está fundamentado.</p></div>
+</div>
+</div></section>
+
+<section class="band plano"><div>
+<h2>¿Quedó claro?</h2>
+<p>Tres partes cortas. Al corregir ves por qué, y podés volver a intentar.</p>
+<div id="actividad"></div>
+</div></section>
